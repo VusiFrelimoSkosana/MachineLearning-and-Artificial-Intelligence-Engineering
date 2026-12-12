@@ -1,5 +1,30 @@
-.ipynb_checkpoints/
+
+# Python virtual environments
+ML_AI_env/
+.venv/
+venv/
+env/
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*.so
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Databases
 *.db
+
+# IDE
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
